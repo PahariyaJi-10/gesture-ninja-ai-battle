@@ -2,7 +2,6 @@
 
 An interactive computer vision game inspired by Fruit Ninja, where players slice fruits using hand gestures — enhanced with an AI opponent for competitive gameplay.
 
----
 
 ## 🚀 Features
 
@@ -16,7 +15,6 @@ An interactive computer vision game inspired by Fruit Ninja, where players slice
 * Start / Restart controls
 * Explosion effects
 
----
 
 ## 🧠 AI Opponent
 
@@ -25,7 +23,6 @@ An interactive computer vision game inspired by Fruit Ninja, where players slice
 * Includes randomness for fair gameplay
 * Competes against player score
 
----
 
 ## 🛠️ Tech Stack
 
