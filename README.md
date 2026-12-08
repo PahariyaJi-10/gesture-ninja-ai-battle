@@ -2,7 +2,6 @@
 
 An interactive computer vision game inspired by Fruit Ninja, where players slice fruits using hand gestures — enhanced with an AI opponent for competitive gameplay.
 
-
 ## 🚀 Features
 
 * Real-time hand tracking using MediaPipe
@@ -15,14 +14,12 @@ An interactive computer vision game inspired by Fruit Ninja, where players slice
 * Start / Restart controls
 * Explosion effects
 
-
 ## 🧠 AI Opponent
 
 * Tracks nearest fruit
 * Moves dynamically toward targets
 * Includes randomness for fair gameplay
 * Competes against player score
-
 
 ## 🛠️ Tech Stack
 
@@ -90,7 +87,6 @@ python main.py
 * UI improvements
 * Leaderboard
 
----
 
 ## 👨‍💻 Author
 
